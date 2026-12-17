@@ -1,0 +1,21 @@
+{
+  "fps": false,
+  "chunks": false,
+  "wireframe": false,
+  "collisions": false,
+  "route": false,
+  "target": false,
+  "coords": false,
+  "vision": false,
+  "hearing": false,
+  "hex_edges": false,
+  "_debug_schema": 4,
+  "vision_range": 80.0,
+  "vision_angle": 120.0,
+  "hearing_range": 160.0,
+  "hearing_notice_threshold": 0.1,
+  "hearing_turn_threshold": 0.3,
+  "aspect_ratio": "4:3",
+  "day_brightness": 100.0,
+  "night_brightness": 100.0
+}

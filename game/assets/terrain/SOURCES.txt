@@ -1,0 +1,5 @@
+Visual in this file was generated with Microsoft Copilot.
+The terrain tiles grass.png, dirt.png, stone.png and shore.png are original generated visual assets.
+
+riverbed_pebbles.png is derived from the existing project stone.png and shore.png assets.
+Visual in this file was generated with Microsoft Copilot.
